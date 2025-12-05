@@ -144,3 +144,7 @@
 screenshots/
 ![alt text](2025-11-28.png)
 ![alt text](screencapture-app-cometchat-app-16721346725f5eb79-credentials-2025-12-05-16_06_04.png)
+<img width="1402" height="685" alt="screencapture-chrome-extension-fdpohaocaechififmbbbbbknoalclacl-editor-html-2025-12-05-16_54_09" src="https://github.com/user-attachments/assets/6d809e4c-6906-41fb-821f-ba253689b75f" />
+<img width="998" height="616" alt="screencapture-chrome-extension-fdpohaocaechififmbbbbbknoalclacl-editor-html-2025-12-05-16_57_42" src="https://github.com/user-attachments/assets/59ad625b-207e-46d3-987c-3b77160a1fad" />
+
+
